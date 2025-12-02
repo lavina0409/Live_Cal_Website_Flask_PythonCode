@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Calculator Website</title>
+    <style>
+        body { font-family: Arial; background: #f5f5f5; padding: 40px; }
+        .box { background: white; padding: 20px; width: 300px; margin: auto; border-radius: 10px; }
+        input, select { width: 100%; padding: 8px; margin-top: 10px; }
+        button { width: 100%; padding: 10px; margin-top: 15px; background: black; color: white; border: none; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Python Calculator</h2>
+
+        <form method="POST">
+            <input type="number" step="any" name="num1" placeholder="Enter first number" required>
+            <input type="number" step="any" name="num2" placeholder="Enter second number" required>
+
+            <select name="operator">
+                <option value="add">Addition (+)</option>
+                <option value="subtract">Subtraction (-)</option>
+                <option value="multiply">Multiplication (*)</option>
+                <option value="divide">Division (/)</option>
+            </select>
+
+            <button type="submit">Calculate</button>
+        </form>
+
+        <h3>Result: {{ result }}</h3>
+    </div>
+</body>
+</html>
